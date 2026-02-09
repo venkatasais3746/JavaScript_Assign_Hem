@@ -8,9 +8,8 @@
 ];
 
 
-let males = employees.filter((a) => a.gender === 'male');
-let maleSalaries = males.map(emp => emp.sal);
-let total = maleSalaries.reduce((sum, sal) => sum + sal, 0);
-console.log(maleSalaries);
-console.log(total);
+let male = employees.filter((a) => a.gender === 'male');
+let ms = male.map(emp => emp.sal);
+let sum = ms.reduce((sum, sal) => sum + sal, 0);
+console.log(sum);
 </script>
