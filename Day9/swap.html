@@ -1,0 +1,24 @@
+<script>
+    str = window.prompt("Enter the String");
+    newstr = '';
+        for (let ch of str) {
+            
+           if (ch >= 'A' && ch <= 'Z') {
+               ch = ch.toLowerCase();
+               newstr = newstr + ch;
+             } 
+           else if (ch >= 'a' && ch <= 'z') {
+               ch = ch.toUpperCase();
+               newstr = newstr + ch;
+             } 
+            else if( ch == ' ')
+            {
+                ch = ' ';
+                newstr = newstr + ch;
+            }
+        }
+
+        console.log(newstr);
+    
+
+</script>

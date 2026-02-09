@@ -1,0 +1,14 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let newstr = '';
+    for(let i = 0;i<str.length;i++)
+    {
+        let c = str[i];
+
+        if (!c.match(/[@#$%^&*!()_+\-=\[\]{};':"\\|,.<>\/?]/g)) {
+            newstr = newstr + c;
+        }
+    }
+    console.log(newstr);
+
+</script>

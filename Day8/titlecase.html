@@ -1,0 +1,14 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let sarr = str.split(' ');
+    let cap = ' ';
+    for(let i = 0;i < sarr.length;i++)
+    {
+       let s = sarr[i];
+       let sub = s[0].toUpperCase();
+       s = sub+ s.substr(1);
+       cap+= s + ' ';
+       
+    }
+    console.log(cap);
+</script>

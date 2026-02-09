@@ -1,0 +1,26 @@
+<script>
+    let roman = window.prompt("Enter the Roman numeral");
+    let res = 0;
+    let romanMap = {
+        I: 1,
+        V: 5,
+        X: 10,
+        L: 50,
+        C: 100,
+        D: 500,
+        M: 1000
+    };
+
+    for (let i = 0; i < roman.length; i++) {
+        let current = romanMap[roman[i]];
+        let next = romanMap[roman[i + 1]];
+
+        if (next > current) {
+            result -= current;
+        } else {
+            result += current;
+        }
+    }
+
+    console.log(res);
+</script>

@@ -1,0 +1,15 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let sarr = str.split(' ');
+    let l = '';
+    for(let i = 0; i<sarr.length; i++)
+    {
+       if(sarr[i].length > l.length)
+       {
+        l = sarr[i];
+       }
+
+    }
+    console.log(l);
+
+</script>

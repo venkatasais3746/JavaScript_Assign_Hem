@@ -1,0 +1,20 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let sarr = str.split(' ');
+    let newstr = '';
+    
+    for(let i = 0; i <sarr.length; i++)
+    {
+        if(i != sarr.length-1)
+        {
+           newstr = newstr + sarr[i][0].toUpperCase() + '.'
+        }
+        else
+        {
+            newstr = newstr + sarr[i].toLowerCase();
+        }
+        
+    }
+    console.log(newstr);
+
+</script>

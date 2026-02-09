@@ -1,0 +1,9 @@
+<script>
+    let str = window.prompt('Enter the string');
+    for (char of str) {
+        if (str.indexOf(char) == str.lastIndexOf(char)) {
+            console.log(char);
+            break;
+        }
+    }
+</script>

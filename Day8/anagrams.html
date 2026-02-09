@@ -1,0 +1,35 @@
+<script>
+    let ana1 = window.prompt("Enter String 1");
+    let ana2 = window.prompt("Enter String 2");
+
+    if (ana1.length !== ana2.length) {
+        console.log("Strings are Not anagrams");
+    } else {
+        let check = true;
+
+        for (let i = 0; i < ana1.length; i++) {
+            let c1 = 0;
+            let c2 = 0;
+
+            for (let j = 0; j < ana1.length; j++) {
+                if (ana1[i] == ana1[j]) {
+                    c1++;
+                }
+                if (ana1[i] == ana2[j]) {
+                    c2++;
+                }
+            }
+
+            if (c1 != c2) {
+                check = false;
+                break;
+            }
+        }
+
+        if (check) {
+            console.log("Strings are Anagrams");
+        } else {
+            console.log("Strings are not anagrams");
+        }
+    }
+</script>

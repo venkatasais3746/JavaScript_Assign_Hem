@@ -1,0 +1,12 @@
+<script>
+    let str = window.prompt('Enter the string');
+    let newstr = '';
+    for(let i = 2;i<str.length-2;i++)
+    {
+       newstr = newstr + '*';
+       
+    }
+    
+    console.log(str.substr(0,2)+ newstr + str.substr(str.length-2,str.length));
+
+</script>

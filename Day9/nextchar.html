@@ -1,0 +1,19 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let alphabets = "abcdefghijklmnopqrstuvwxyz";
+    let newstr = "";
+    for(c of str)
+    {
+      
+      let i = alphabets.indexOf(c.toLowerCase());
+      let next = alphabets[(i + 1) % 26];
+      
+      if (c == c.toUpperCase()) {
+                newstr += next.toUpperCase();
+            } else {
+                newstr += next;
+            }
+    
+    }
+    console.log(newstr);
+</script>

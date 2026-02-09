@@ -1,0 +1,15 @@
+<script>
+    let str = window.prompt("Enter the string");
+    let newstr = '';
+    for(i = 0;i<str.length;i++)
+    {
+        newstr = newstr + str[i];
+        if((i + 1) % 4 == 0 && i !== str.length - 1)
+        {
+           newstr = newstr + '-'
+        }
+
+    }
+    console.log(newstr);
+    
+</script>

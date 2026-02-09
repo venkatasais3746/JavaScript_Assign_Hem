@@ -1,0 +1,26 @@
+<script>
+    let str = window.prompt("Enter the 3 letter string");
+    let newstr = '';
+    if(str.length == 3)
+    {
+        for(i=0;i<3;i++)
+        {
+            for(j=0;j<3;j++)
+            {
+                for(k=0;k<3;k++)
+                {
+                  newstr = str[i] + str[j] + str[k];
+                  console.log(newstr);
+                }
+            
+            }
+        }
+    
+    
+    }
+    else
+    {
+        console.log("Only 3 digit string should be entered");
+    }
+
+</script>

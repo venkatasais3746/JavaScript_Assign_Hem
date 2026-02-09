@@ -1,0 +1,30 @@
+<script>
+    let str = window.prompt("Enter Brackets");
+
+    let flag = true;
+    let st = [];
+    for(let c of str){
+
+        if(c === '(' || c === '{' || c === '['){
+            st.push(c);
+        }
+
+        else if(c === ')' || c === '}' || c === ']'){
+
+            let last = st.pop();
+
+            if(
+                (c === ')' && last !== '(') ||
+                (c === '}' && last !== '{') ||
+                (c === ']' && last !== '[')
+            ){
+                flag = false;
+                break;
+            }
+        }
+    }
+    if(st.length !== 0){
+        flag = false;
+    }
+    console.log(flag);
+</script>
