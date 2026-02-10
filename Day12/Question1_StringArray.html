@@ -1,0 +1,30 @@
+<script>
+    const arr = [ 
+				'b', 'a', 'k', 'e', '',
+				'c', 'a', 'k', 'e', '',
+				'e', 'a', 't'
+				];
+    let newarr = [];
+    let str = '';
+    for(let a of arr)
+    {
+        
+        if(a != '')
+        {
+            str = str + a;
+        }
+        else
+        {
+            console.log(str);
+            newarr.push(str);
+            str = '';
+        }
+
+
+
+    }
+    
+    newarr.push(str);
+    console.log(newarr)
+
+</script>

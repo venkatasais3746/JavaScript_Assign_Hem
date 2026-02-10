@@ -1,0 +1,31 @@
+<script>
+    const orders = [
+  { orderId: 1, customer: "A", items: [{ price: 100, qty: 2 }, { price: 50, qty: 1 }] },
+  { orderId: 2, customer: "B", items: [{ price: 200, qty: 1 }] },
+  { orderId: 3, customer: "A", items: [{ price: 150, qty: 3 }] }
+];
+orders.map((o) => {
+     let sum = 0;
+     let i = o.items;
+     
+     for( item of i)
+     {
+        sum = sum + (item.price *item. qty);
+     }
+     o.total = sum;
+     
+})
+console.log(orders);
+let highest = orders[0];
+for(let spend of orders)
+{
+    if(highest.total > spend.total)
+    {
+        highest = spend;
+    }
+    
+}
+console.log(`The highest spending customer is ${highest.customer}`);
+
+
+</script>

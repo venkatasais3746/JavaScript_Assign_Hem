@@ -1,0 +1,27 @@
+<script>
+    const products2 = [
+  { id: 1, name: "Laptop", price: 50000, quantity: 2 },
+  { id: 2, name: "Mobile", price: 20000, quantity: 5 },
+  { id: 3, name: "Headphones", price: 2000, quantity: 10 },
+  { id: 4, name: "Keyboard", price: 1500, quantity: 4 },
+  { id: 5, name: "Monitor", price: 12000, quantity: 3 }
+];
+ let priceMap = {low: [], medium: [], high: []};
+ 
+ for(let prod of products2)
+ {
+    if(prod.price<= 5000)
+    {
+        priceMap.low.push(prod);
+    }
+    else if(prod.price > 5000 && prod.price <= 20000)
+    {
+        priceMap.medium.push(prod);
+    }
+    else if(prod.price > 20000)
+    {
+        priceMap.high.push(prod);
+    }
+ }
+ console.log(priceMap);
+</script>

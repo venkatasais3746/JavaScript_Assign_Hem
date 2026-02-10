@@ -1,0 +1,33 @@
+<script>
+    const students = [
+  { name: "A", marks: [80, 90, 70] },
+  { name: "B", marks: [60, 75, 85] },
+  { name: "C", marks: [95, 92, 88] }
+];
+
+students.map((m) => {
+    let sum = 0;
+    let arr = m.marks;
+    for(let i of arr)
+    {
+        sum = sum + i;
+    }
+    m.average = sum/3;
+})
+console.log(students);
+
+let morethan_85 = students.filter((a) => a.average > 85);
+console.log(morethan_85);
+
+let topper = students[0];
+for(let student of students)
+{
+    if(student.average > topper.average)
+    {
+        topper = student;
+    }
+    
+}
+console.log(`The topper is ${topper.name}`);
+
+</script>
