@@ -7,10 +7,12 @@
   { id: 5, name: "Cough Syrup", category: "Cold", price: 75, expiry: "2025-08-01" },
 ];
 
+
 let today_date =  new Date();
-//console.log(today_date);
+console.log(today_date);
 let expired = medicines.filter((exp) => {
     return new Date(exp.expiry) < today_date;
 });
+
 console.log(expired);
 </script>
